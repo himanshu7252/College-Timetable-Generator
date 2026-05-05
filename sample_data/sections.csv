@@ -1,0 +1,3 @@
+name,code,program,semester,strength,availability,subject_requirements
+IT A,IT-A,B.Tech IT,3,32,{},"[{""subject_code"":""MAT201"",""teacher_codes"":[""T-MATH-02""],""weekly_hours"":4,""room_type"":""theory"",""consecutive_slots"":1,""preferred_days"":[""Monday"",""Wednesday""]},{""subject_code"":""CSL201"",""teacher_codes"":[""T-PROG-02""],""weekly_hours"":4,""room_type"":""lab"",""consecutive_slots"":2,""preferred_days"":[""Tuesday"",""Thursday""]}]"
+

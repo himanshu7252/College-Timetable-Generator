@@ -1,0 +1,4 @@
+name,code,capacity,room_type,building,availability
+Lecture Hall 201,LH201,60,theory,Academic Block B,{}
+Programming Lab 2,LAB-2,36,lab,Tech Block,{}
+

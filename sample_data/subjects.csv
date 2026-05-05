@@ -1,0 +1,4 @@
+name,code,department,room_type_required,default_consecutive_slots,description
+Discrete Mathematics,MAT201,Mathematics,theory,1,Foundation mathematics for second semester students.
+Python Programming Lab,CSL201,Computer Science,lab,2,Hands-on programming lab with consecutive periods.
+
